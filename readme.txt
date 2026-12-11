@@ -66,4 +66,38 @@ dfu-util -d 0483:df11 -a 0 -s 0x08000000:131072 -U nanovna-h-backup.bin
 That worked, and it was byte-for-byte identical to the firmware backup
 I had made through the stock UI using an SDCard.
 
+Step 3: flash new firmware
 
+>>>>>
+MaxiMini:nanovna-dipstick timborn$ dfu-util -d 0483:df11 -a 0 -s 0x08000000:leave -D NanoVNA-H_DipStick-Lite-0.12.bin 
+dfu-util 0.11
+
+Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
+Copyright 2010-2021 Tormod Volden and Stefan Schmidt
+This program is Free Software and has ABSOLUTELY NO WARRANTY
+Please report bugs to http://sourceforge.net/p/dfu-util/tickets/
+
+dfu-util: Warning: Invalid DFU suffix signature
+dfu-util: A valid DFU suffix will be required in a future dfu-util release
+Opening DFU capable USB device...
+Device ID 0483:df11
+Device DFU version 011a
+Claiming USB DFU Interface...
+Setting Alternate Interface #0 ...
+Determining device status...
+DFU state(2) = dfuIDLE, status(0) = No error condition is present
+DFU mode device DFU version 011a
+Device returned transfer size 2048
+DfuSe interface name: "Internal Flash  "
+Downloading element to address = 0x08000000, size = 95328
+Erase   	[=========================] 100%        95328 bytes
+Erase    done.
+Download	[=========================] 100%        95328 bytes
+Download done.
+File downloaded successfully
+Submitting leave request...
+Transitioning to dfuMANIFEST state
+>>>>>
+
+When completed, device rebooted to new firmware.
+Now to test/play.  Woot!
