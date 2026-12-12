@@ -1,3 +1,23 @@
+### NB time entries, most recent on top
+
+Sat Dec 12 07:18:59 MST 2026
+----------------------------
+DipStick Lite 0.15 came out this morning.  Load and test.
+
+1. https://github.com/HamRadioDude/NanoVNA-DipStick/releases/tag/lite-0.15
+2. put device into DFU mode using menu
+3. dfu-util -d 0483:df11 -a 0 -s 0x08000000:leave -D NanoVNA-H_DipStick-Lite-0.15.bin 
+   Some slightly concerning msgs went by from dfu-util:
+
+   dfu-util: Warning: Invalid DFU suffix signature
+   dfu-util: A valid DFU suffix will be required in a future dfu-util release
+
+   Determining device status...
+   DFU state(10) = dfuERROR, status(10) = Device's firmware is corrupt. It cannot return to run-time (non-DFU) operations
+   
+   As it appears to have worked I don't think the messages are harmful.
+
+
 Fri Dec 11 10:24:23 MST 2026
 ----------------------------
 Vasilli shared YouTube of a guy with firmware for NanoVNA that looks 
