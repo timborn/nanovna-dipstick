@@ -1,5 +1,9 @@
 ### NB time entries, most recent on top
 
+Sun Dec 13 09:46:36 MST 2026
+----------------------------
+installed Lite 0.16.  ASW
+
 Sat Dec 12 07:18:59 MST 2026
 ----------------------------
 DipStick Lite 0.15 came out this morning.  Load and test.
