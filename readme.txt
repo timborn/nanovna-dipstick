@@ -24,7 +24,7 @@ DipStick Lite 0.15 came out this morning.  Load and test.
 
 Fri Dec 11 10:24:23 MST 2026
 ----------------------------
-Vasilli shared YouTube of a guy with firmware for NanoVNA that looks 
+Vitaliy shared YouTube of a guy with firmware for NanoVNA that looks 
 very useful, called 'DipStick'.
 
 https://www.youtube.com/watch?v=e7sSePDH8Os
